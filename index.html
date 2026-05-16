@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Premium ERP for schools and colleges — admissions, fees, academics, and operations in one platform."
+    />
+    <title>Premium ERP for Schools &amp; Colleges | CampusOne</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <div class="sticky-stack" id="sticky-stack">
+      <header class="scroll-header" id="scroll-header" aria-hidden="true">
+        <div class="scroll-header__inner">
+          <a class="scroll-header__brand" href="#hero" aria-label="CampusOne home">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <span class="scroll-header__title">CampusOne</span>
+          </a>
+          <a class="btn btn--primary btn--small" href="#inquiry">Get Started</a>
+        </div>
+      </header>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <div class="site-nav__inner container">
+          <a class="site-nav__brand" href="#hero" aria-label="CampusOne home">
+            <span class="logo-mark logo-mark--lg" aria-hidden="true"></span>
+            <span class="site-nav__wordmark">CampusOne</span>
+          </a>
+          <button
+            type="button"
+            class="site-nav__toggle"
+            id="nav-toggle"
+            aria-expanded="false"
+            aria-controls="nav-menu"
+          >
+            <span class="visually-hidden">Menu</span>
+            <span class="site-nav__toggle-bar" aria-hidden="true"></span>
+            <span class="site-nav__toggle-bar" aria-hidden="true"></span>
+            <span class="site-nav__toggle-bar" aria-hidden="true"></span>
+          </button>
+          <ul class="site-nav__menu" id="nav-menu">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li class="site-nav__mobile-only"><a class="site-nav__login-link" href="#inquiry">Log in</a></li>
+            <li class="site-nav__mobile-cta">
+              <a class="btn btn--primary btn--block" href="#inquiry">Get Started</a>
+            </li>
+          </ul>
+          <div class="site-nav__actions">
+            <a class="btn btn--outline btn--small" href="#inquiry">Log in</a>
+            <a class="btn btn--primary btn--small site-nav__cta" href="#inquiry">Get Started</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <main id="main">
+      <section class="hero" id="hero" aria-labelledby="hero-heading">
+        <div class="container hero__grid">
+          <div class="hero-gallery">
+            <div class="hero-gallery__stage">
+              <figure class="hero-gallery__main">
+                <img
+                  id="hero-main-image"
+                  src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=960&h=720&fit=crop"
+                  data-full="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1600&h=1200&fit=crop"
+                  width="640"
+                  height="480"
+                  alt="Students collaborating in a science laboratory"
+                  decoding="async"
+                  fetchpriority="high"
+                />
+              </figure>
+              <aside class="hero-gallery__zoom" id="hero-zoom" aria-hidden="true" hidden>
+                <div class="hero-gallery__zoom-inner" id="hero-zoom-inner"></div>
+              </aside>
+            </div>
+            <div class="hero-gallery__thumbs" role="tablist" aria-label="Gallery views">
+              <button
+                type="button"
+                class="hero-gallery__thumb is-active"
+                role="tab"
+                aria-selected="true"
+                data-src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=960&h=720&fit=crop"
+                data-full="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1600&h=1200&fit=crop"
+                data-alt="Students collaborating in a science laboratory"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=200&h=150&fit=crop"
+                  width="120"
+                  height="90"
+                  alt=""
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="hero-gallery__thumb"
+                role="tab"
+                aria-selected="false"
+                data-src="https://images.unsplash.com/photo-1523240795612-9a054b055db1?w=960&h=720&fit=crop"
+                data-full="https://images.unsplash.com/photo-1523240795612-9a054b055db1?w=1600&h=1200&fit=crop"
+                data-alt="Students studying together in a classroom"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1523240795612-9a054b055db1?w=200&h=150&fit=crop"
+                  width="120"
+                  height="90"
+                  alt=""
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="hero-gallery__thumb"
+                role="tab"
+                aria-selected="false"
+                data-src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=960&h=720&fit=crop"
+                data-full="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600&h=1200&fit=crop"
+                data-alt="Graduation ceremony celebration"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=200&h=150&fit=crop"
+                  width="120"
+                  height="90"
+                  alt=""
+                  decoding="async"
+                />
+              </button>
+              <button
+                type="button"
+                class="hero-gallery__thumb"
+                role="tab"
+                aria-selected="false"
+                data-src="https://images.unsplash.com/photo-1509062522246-645594f9d4f2?w=960&h=720&fit=crop"
+                data-full="https://images.unsplash.com/photo-1509062522246-645594f9d4f2?w=1600&h=1200&fit=crop"
+                data-alt="University library with students reading"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1509062522246-645594f9d4f2?w=200&h=150&fit=crop"
+                  width="120"
+                  height="90"
+                  alt=""
+                  decoding="async"
+                />
+              </button>
+            </div>
+          </div>
+          <div class="hero__copy">
+            <h1 id="hero-heading" class="hero__title">
+              Premium ERP for Schools &amp; Colleges
+            </h1>
+            <div class="hero__rating" aria-label="Rated 4.8 out of 5">
+              <span class="hero__stars" aria-hidden="true">★★★★★</span>
+              <span class="hero__rating-score">4.8</span>
+              <span class="hero__rating-count">(2.4k reviews)</span>
+            </div>
+            <p class="hero__lede">
+              Unify admissions, fees, academics, transport, and communication in one
+              secure cloud platform — built for CBSE, ICSE, IB, and state boards.
+            </p>
+            <ul class="hero__list">
+              <li>Role-based access for admin, teachers, parents, and students</li>
+              <li>Mobile apps with offline-friendly attendance and homework</li>
+              <li>Bank-grade encryption and daily backups</li>
+            </ul>
+            <a class="btn btn--primary" href="#inquiry">Book a Demo</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="specs" id="specs" aria-labelledby="specs-heading">
+        <div class="container">
+          <h2 id="specs-heading" class="specs__title">Technical Specifications</h2>
+          <div class="specs__table-wrap" role="region" aria-label="Product specification table">
+            <table class="specs__table">
+              <thead>
+                <tr>
+                  <th scope="col">Attribute</th>
+                  <th scope="col">Value</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>School type</td>
+                  <td>Co-ed, Day &amp; Boarding</td>
+                </tr>
+                <tr>
+                  <td>Board / curriculum</td>
+                  <td>CBSE, ICSE, IB, State — configurable per campus</td>
+                </tr>
+                <tr>
+                  <td>Gender</td>
+                  <td>Co-educational (single-sex campuses supported)</td>
+                </tr>
+                <tr>
+                  <td>Deployment</td>
+                  <td>Cloud SaaS (private cloud option)</td>
+                </tr>
+                <tr>
+                  <td>Integrations</td>
+                  <td>Payment gateways, SMS, email, biometric &amp; RFID hardware</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="features" id="features" aria-labelledby="features-heading">
+        <div class="container">
+          <h2 id="features-heading" class="section-heading">Why choose our ERP?</h2>
+          <p class="section-sub">
+            Everything your institution needs to run smoothly — from the front office
+            to the classroom and finance team.
+          </p>
+          <ul class="features__grid">
+            <li class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                  <path d="M6 26 V10 H26 V26 Z" stroke="currentColor" stroke-width="2" />
+                  <path d="M10 10 V6 H22 V10" stroke="currentColor" stroke-width="2" />
+                </svg>
+              </span>
+              <h3 class="feature-card__title">Admissions &amp; CRM</h3>
+              <p>Online enquiries, merit lists, document collection, and seat allocation workflows.</p>
+            </li>
+            <li class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                  <circle cx="16" cy="14" r="6" stroke="currentColor" stroke-width="2" />
+                  <path d="M8 28 C8 22 24 22 24 28" stroke="currentColor" stroke-width="2" fill="none" />
+                </svg>
+              </span>
+              <h3 class="feature-card__title">Student lifecycle</h3>
+              <p>Profiles, promotions, alumni, health records, and ID cards in one student 360° view.</p>
+            </li>
+            <li class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                  <path d="M6 22 L16 8 L26 22 Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <h3 class="feature-card__title">Fees &amp; finance</h3>
+              <p>Installments, concessions, receipts, Tally export, and reconciliation dashboards.</p>
+            </li>
+            <li class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                  <rect x="6" y="8" width="20" height="18" rx="2" stroke="currentColor" stroke-width="2" />
+                  <path d="M10 14 H22 M10 18 H18" stroke="currentColor" stroke-width="2" />
+                </svg>
+              </span>
+              <h3 class="feature-card__title">Academics &amp; LMS</h3>
+              <p>Timetable, lesson plans, assignments, gradebooks, and report cards aligned to your board.</p>
+            </li>
+            <li class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                  <path d="M8 24 L16 6 L24 24" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                  <path d="M11 18 H21" stroke="currentColor" stroke-width="2" />
+                </svg>
+              </span>
+              <h3 class="feature-card__title">Transport &amp; safety</h3>
+              <p>Routes, GPS tracking, pickup verification, and instant alerts to parents.</p>
+            </li>
+            <li class="feature-card">
+              <span class="feature-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+                  <path d="M16 6 L26 12 V22 L16 28 L6 22 V12 Z" stroke="currentColor" stroke-width="2" />
+                </svg>
+              </span>
+              <h3 class="feature-card__title">Analytics</h3>
+              <p>Drop-out risk, fee collection trends, and teacher workload KPIs out of the box.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="quote" id="inquiry" aria-labelledby="inquiry-heading">
+        <div class="container quote__inner">
+          <div class="quote__intro" id="about">
+            <h2 id="inquiry-heading" class="section-heading">Request a Demo</h2>
+            <p class="section-sub">
+              Share your institution size and boards — we’ll tailor a walkthrough to your
+              workflows and integrations.
+            </p>
+          </div>
+          <form class="quote-form" id="quote-form" action="#" method="post" novalidate>
+            <div class="quote-form__row">
+              <label class="field">
+                <span class="field__label">Name</span>
+                <input class="field__input" type="text" name="name" autocomplete="name" required />
+              </label>
+              <label class="field">
+                <span class="field__label">Email</span>
+                <input class="field__input" type="email" name="email" autocomplete="email" required />
+              </label>
+            </div>
+            <label class="field">
+              <span class="field__label">Phone number</span>
+              <input class="field__input" type="tel" name="phone" autocomplete="tel" />
+            </label>
+            <label class="field">
+              <span class="field__label">Message</span>
+              <textarea class="field__input field__input--area" name="message" rows="4"></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary btn--block">Submit inquiry</button>
+            <p class="quote-form__note" id="quote-form-note" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="strip-section" id="life-campus" aria-labelledby="strip-heading">
+        <div class="container">
+          <h2 id="strip-heading" class="section-heading">Life on campus</h2>
+          <p class="section-sub">A glimpse of the experiences your ERP helps coordinate every day.</p>
+        </div>
+        <div class="strip-carousel" id="strip-carousel" aria-label="Campus image strip">
+          <button type="button" class="strip-carousel__btn strip-carousel__btn--prev" id="strip-prev" aria-label="Previous images">
+            <span aria-hidden="true">&#8249;</span>
+          </button>
+          <div class="strip-carousel__viewport">
+            <ul class="strip-carousel__track" id="strip-track">
+              <li class="strip-carousel__cell">
+                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=400&h=400&fit=crop" width="280" height="280" alt="Children in classroom activity" loading="lazy" decoding="async" />
+              </li>
+              <li class="strip-carousel__cell">
+                <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=400&h=400&fit=crop" width="280" height="280" alt="Sports day on school field" loading="lazy" decoding="async" />
+              </li>
+              <li class="strip-carousel__cell">
+                <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=400&h=400&fit=crop" width="280" height="280" alt="School auditorium event" loading="lazy" decoding="async" />
+              </li>
+              <li class="strip-carousel__cell">
+                <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?w=400&h=400&fit=crop" width="280" height="280" alt="Students with books in library" loading="lazy" decoding="async" />
+              </li>
+              <li class="strip-carousel__cell">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=400&fit=crop" width="280" height="280" alt="Teacher explaining at whiteboard" loading="lazy" decoding="async" />
+              </li>
+              <li class="strip-carousel__cell">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=400&fit=crop" width="280" height="280" alt="Computer lab session" loading="lazy" decoding="async" />
+              </li>
+            </ul>
+          </div>
+          <button type="button" class="strip-carousel__btn strip-carousel__btn--next" id="strip-next" aria-label="Next images">
+            <span aria-hidden="true">&#8250;</span>
+          </button>
+        </div>
+      </section>
+
+      <section
+        class="product-carousel-section"
+        id="product-carousel"
+        aria-labelledby="product-carousel-heading"
+      >
+        <div class="container">
+          <h2 id="product-carousel-heading" class="section-heading">Product spotlight</h2>
+          <p class="section-sub">
+            Hover the active slide on desktop to see zoomed detail — use arrows, dots, or swipe on mobile.
+          </p>
+          <div
+            class="carousel"
+            id="image-carousel"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Platform screenshots"
+          >
+            <div class="carousel__viewport">
+              <button type="button" class="carousel__control carousel__control--prev" id="carousel-prev" aria-controls="carousel-track">
+                <span class="visually-hidden">Previous slide</span>
+                <span aria-hidden="true">&#8249;</span>
+              </button>
+              <div class="carousel__track carousel__track--square" id="carousel-track" tabindex="0" aria-live="polite">
+                <article class="carousel__slide is-active" data-index="0" aria-hidden="false" data-full="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=1600&h=1600&fit=crop">
+                  <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=640&h=640&fit=crop" width="400" height="400" alt="Students in laboratory" loading="lazy" decoding="async" />
+                </article>
+                <article class="carousel__slide" data-index="1" aria-hidden="true" data-full="https://images.unsplash.com/photo-1523240795612-9a054b055db1?w=1600&h=1600&fit=crop">
+                  <img src="https://images.unsplash.com/photo-1523240795612-9a054b055db1?w=640&h=640&fit=crop" width="400" height="400" alt="Classroom collaboration" loading="lazy" decoding="async" />
+                </article>
+                <article class="carousel__slide" data-index="2" aria-hidden="true" data-full="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1600&h=1600&fit=crop">
+                  <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=640&h=640&fit=crop" width="400" height="400" alt="Graduation caps" loading="lazy" decoding="async" />
+                </article>
+                <article class="carousel__slide" data-index="3" aria-hidden="true" data-full="https://images.unsplash.com/photo-1509062522246-645594f9d4f2?w=1600&h=1600&fit=crop">
+                  <img src="https://images.unsplash.com/photo-1509062522246-645594f9d4f2?w=640&h=640&fit=crop" width="400" height="400" alt="Library study" loading="lazy" decoding="async" />
+                </article>
+              </div>
+              <button type="button" class="carousel__control carousel__control--next" id="carousel-next" aria-controls="carousel-track">
+                <span class="visually-hidden">Next slide</span>
+                <span aria-hidden="true">&#8250;</span>
+              </button>
+              <aside class="carousel__zoom" id="carousel-zoom" aria-hidden="true" hidden>
+                <div class="carousel__zoom-inner" id="carousel-zoom-inner"></div>
+              </aside>
+            </div>
+            <div class="carousel__dots" id="carousel-dots" role="tablist" aria-label="Slides"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+        <div class="container">
+          <h2 id="testimonials-heading" class="section-heading">What our clients say</h2>
+          <p class="section-sub">Trusted by progressive schools and college groups across the region.</p>
+          <ul class="testimonials__grid">
+            <li>
+              <article class="testimonial-card">
+                <img class="testimonial-card__avatar" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=120&h=120&fit=crop&facepad=2" width="64" height="64" alt="" decoding="async" />
+                <blockquote class="testimonial-card__quote">
+                  <p>
+                    Fee collection used to take weeks. With CampusOne, receipts and reminders are
+                    automated — our finance team finally has breathing room.
+                  </p>
+                </blockquote>
+                <p class="testimonial-card__cite"><strong>Rajesh Kumar</strong><span>, Principal, Greenwood International</span></p>
+              </article>
+            </li>
+            <li>
+              <article class="testimonial-card">
+                <img class="testimonial-card__avatar" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=120&h=120&fit=crop&facepad=2" width="64" height="64" alt="" decoding="async" />
+                <blockquote class="testimonial-card__quote">
+                  <p>
+                    Parents love the mobile app — attendance, homework, and notices in one place.
+                    Support tickets dropped by half in the first term.
+                  </p>
+                </blockquote>
+                <p class="testimonial-card__cite"><strong>Anita Desai</strong><span>, IT Director, Lakeview Academy</span></p>
+              </article>
+            </li>
+            <li>
+              <article class="testimonial-card">
+                <img class="testimonial-card__avatar" src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=120&h=120&fit=crop&facepad=2" width="64" height="64" alt="" decoding="async" />
+                <blockquote class="testimonial-card__quote">
+                  <p>
+                    We run three campuses. Central admissions with per-branch reporting was a game
+                    changer for our trust leadership.
+                  </p>
+                </blockquote>
+                <p class="testimonial-card__cite"><strong>Vikram Singh</strong><span>, COO, TriCity Education Group</span></p>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="pricing-teaser" id="pricing" aria-labelledby="pricing-heading">
+        <div class="container pricing-teaser__inner">
+          <h2 id="pricing-heading" class="section-heading">Flexible pricing</h2>
+          <p class="section-sub">
+            Per-student and per-campus plans — <a href="#inquiry">contact sales</a> for a tailored quote aligned to your Figma commercial page.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-cta">
+        <div class="container footer-cta__inner">
+          <h2 class="footer-cta__title">Ready to transform your school?</h2>
+          <form class="footer-cta__form" id="newsletter-form" action="#" method="post">
+            <label class="visually-hidden" for="newsletter-email">Email for updates</label>
+            <input id="newsletter-email" class="footer-cta__input" type="email" name="email" placeholder="Enter your email" autocomplete="email" required />
+            <button type="submit" class="btn btn--accent">Subscribe</button>
+          </form>
+          <p class="footer-cta__note" id="newsletter-note" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="container site-footer__grid">
+        <div class="site-footer__col">
+          <a class="site-footer__brand" href="#hero">
+            <span class="logo-mark" aria-hidden="true"></span>
+            <span>CampusOne</span>
+          </a>
+          <p class="site-footer__text">
+            Cloud ERP for K‑12 and higher education — admissions to alumni in one connected platform.
+          </p>
+        </div>
+        <div class="site-footer__col">
+          <h3 class="site-footer__heading">Company</h3>
+          <ul class="site-footer__links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#inquiry">Careers</a></li>
+            <li><a href="#inquiry">Press</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h3 class="site-footer__heading">Products</h3>
+          <ul class="site-footer__links">
+            <li><a href="#features">ERP suite</a></li>
+            <li><a href="#features">Mobile apps</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+        <div class="site-footer__col">
+          <h3 class="site-footer__heading">Support</h3>
+          <ul class="site-footer__links">
+            <li><a href="#inquiry">Help center</a></li>
+            <li><a href="mailto:hello@campusone.example">hello@campusone.example</a></li>
+            <li><a href="tel:+18005550199">+1 (800) 555-0199</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__social-row">
+        <div class="container site-footer__social-inner">
+          <ul class="site-footer__social" aria-label="Social media">
+            <li><a href="#" class="social-link" aria-label="Facebook">f</a></li>
+            <li><a href="#" class="social-link" aria-label="LinkedIn">in</a></li>
+            <li><a href="#" class="social-link" aria-label="YouTube">▶</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bar">
+        <div class="container site-footer__bar-inner">
+          <p>&copy; <span id="year"></span> CampusOne Education Technologies. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
